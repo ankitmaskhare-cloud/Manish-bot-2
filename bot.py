@@ -14,7 +14,7 @@ from telebot.types import MessageEntity
 # CONFIG
 # ═════════════════════════════════════════════
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "9116006017:AAG148CySxy1GrMM8r9bRWwMjxD6QPKAKj4")
-ADMIN_IDS = [8498419947, 7110890463]
+ADMIN_IDS = [7949836203, 7110890463]
 API_URL = f"https://api.telegram.org/bot{BOT_TOKEN}"
 
 DATA_FILE = os.path.join(os.getcwd(), "data.json")
